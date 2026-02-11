@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(75, 78, 226);
+}
+h2{color: black;
+    text-align: center;
+    font-size: large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-shadow: 5px 5px red;
+
+}
+p{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+
+}
+#div1 {
+  border-radius: 25px;
+  background-color: #a54040;
+  padding: 20px;
+}
+.button {
+  transition-duration: 0.4s;
+}
+
+.button:hover {
+  background-color: #9dbf9e; /* Green */
+  color: white;
+}
